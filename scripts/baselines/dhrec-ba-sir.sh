@@ -1,0 +1,11 @@
+cd "$(dirname "$0")/../.." && PYTHONPATH=. python3 ./baselines/dhrec.py \
+  --dataset ba-sir \
+  --seed 123456789 \
+  --data_dir input \
+  --output output/dhrec-ba-sir.pt \
+  --device "$1" \
+  --b_pI0 0.001 \
+  --b_pR0 0.001 \
+  --b_steps 500 \
+  --b_lr 0.003 \
+  --obs_ts 5

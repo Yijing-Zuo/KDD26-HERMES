@@ -1,0 +1,21 @@
+cd "$(dirname "$0")/../.." && PYTHONPATH=. python3 ./baselines/spin.py \
+  --dataset ba-sir \
+  --seed 123456789 \
+  --data_dir input \
+  --output output/spin-ba-sir.pt \
+  --device "$1" \
+  --obs_time 5 \
+  --b_pI0 0.001 \
+  --b_pR0 0.001 \
+  --b_steps 500 \
+  --b_lr 0.003 \
+  --u_size 1 \
+  --hidden_size 32 \
+  --reweight softmax \
+  --n_layers 4 \
+  --eta 3 \
+  --message_layers 1 \
+  --lr 0.0008 \
+  --l2_reg 0.0 \
+  --epochs 300 \
+  --batch_size 1

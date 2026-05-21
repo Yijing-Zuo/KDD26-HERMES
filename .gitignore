@@ -1,0 +1,39 @@
+﻿# OS files
+.DS_Store
+**/.DS_Store
+Thumbs.db
+
+# Python cache
+__pycache__/
+*.py[cod]
+*$py.class
+.ipynb_checkpoints/
+.pytest_cache/
+.mypy_cache/
+.cache/
+
+# Virtual environments
+.env
+.venv/
+venv/
+env/
+ENV/
+
+# IDE/editor files
+.idea/
+.vscode/
+
+# Local experiment/debug folders
+experiments/
+logs/
+log2/
+checkpoints/
+
+# Generated outputs: keep the folder, ignore generated files
+output/*
+!output/.gitkeep
+
+# Temporary/generated files
+*.log
+*.tmp
+*.pkl.tmp

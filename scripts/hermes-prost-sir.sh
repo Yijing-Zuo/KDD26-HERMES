@@ -1,0 +1,22 @@
+cd .. && python3 ./hermes.py \
+  --dataset prost-sir \
+  --seed 123456789 \
+  --data_dir input \
+  --output output/hermes-prost-sir.pt \
+  --device "$1" \
+  --b_pI0 0.001 \
+  --b_pR0 0.001 \
+  --b_steps 500 \
+  --b_lr 0.003 \
+  --q_steps 250 \
+  --q_lr 0.003 \
+  --q_hid 16 \
+  --q_gnn 3 \
+  --q_mlp 2 \
+  --q_samples 10 \
+  --q_zlim 16 \
+  --p_coef 1.0 \
+  --t_samples 100 \
+  --t_steps 100 \
+  --t_keep 0.5 \
+  --obs_time 7

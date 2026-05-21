@@ -1,0 +1,17 @@
+cd "$(dirname "$0")/../.." && PYTHONPATH=. python3 ./baselines/gin.py \
+  --dataset oregon2-sir \
+  --seed 123456789 \
+  --data_dir input \
+  --output output/gin-oregon2-sir.pt \
+  --device "$1" \
+  --b_pI0 0.001 \
+  --b_pR0 0.001 \
+  --b_steps 500 \
+  --b_lr 0.003 \
+  --lr 0.001 \
+  --epochs 300 \
+  --batch_size 16 \
+  --units 32 \
+  --layers 3 \
+  --dropout 0.1 \
+  --obs_ts 7,15

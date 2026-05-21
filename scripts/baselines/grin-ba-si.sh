@@ -1,0 +1,11 @@
+cd "$(dirname "$0")/../.." && PYTHONPATH=. python3 ./baselines/grin.py \
+  --dataset ba-si \
+  --seed 123456789 \
+  --data_dir input \
+  --output output/grin-ba-si.pt \
+  --device "$1" \
+  --obs_time 5 \
+  --b_pI0 0.001 \
+  --b_pR0 0.0 \
+  --b_steps 500 \
+  --b_lr 0.003

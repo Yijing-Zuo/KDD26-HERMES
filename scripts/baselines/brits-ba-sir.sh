@@ -1,0 +1,17 @@
+cd "$(dirname "$0")/../.." && PYTHONPATH=. python3 ./baselines/brits.py \
+  --dataset ba-sir \
+  --seed 123456789 \
+  --data_dir input \
+  --output output/brits-ba-sir.pt \
+  --device "$1" \
+  --obs_time 5 \
+  --b_pI0 0.001 \
+  --b_pR0 0.001 \
+  --b_steps 500 \
+  --b_lr 0.003 \
+  --lr 0.001 \
+  --epochs 1000 \
+  --batch_size 64 \
+  --hid_size 108 \
+  --impute_weight 0.3 \
+  --label_weight 1.0
